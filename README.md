@@ -1,6 +1,26 @@
 ## Demonstração do projeto
+## Demonstração do projeto
 
-<iframe width="1059" height="564" src="https://www.youtube.com/embed/mIpoU_loZ8I" title="IA hacker que invade tudo em minutos: Como Instalar, Configurar grátis! Fixo no primeiro comentario" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div align="center">
+
+  <a href="https://youtu.be/mIpoU_loZ8I">
+    <img
+      src="https://img.youtube.com/vi/mIpoU_loZ8I/maxresdefault.jpg"
+      alt="ARTEX PT-BR - Demonstração oficial"
+      width="100%"
+    />
+  </a>
+
+  <h3>ARTEX PT-BR — Demonstração oficial</h3>
+
+  <p>Conheça o projeto, suas funcionalidades e recursos.</p>
+
+  <a href="https://youtu.be/mIpoU_loZ8I">
+    <img src="https://img.shields.io/badge/ASSISTIR_NO_YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Assistir no YouTube"/>
+  </a>
+
+</div>
+
 Clique na imagem para assistir ao vídeo.
 # ArtexOS 2.0.12 — Inteligência Artificial, Segurança e Autonomia
 
@@ -44,6 +64,8 @@ Construir um ecossistema tecnológico brasileiro que ofereça liberdade digital,
 **Arquitetura:** AMD64 — 64 bits  
 **Idioma principal:** Português brasileiro  
 **Des
+Baixar ISO
+https://drive.google.com/file/d/1NvFM-Wsq72wycaPGAcUIArjcqFEyvs7i/view?usp=sharing
 # ARTEX 2.0 — Inteligência Multiagente
 
 **Segurança cibernética • Inteligência artificial local • Português Brasil**
