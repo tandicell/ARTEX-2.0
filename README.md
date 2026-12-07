@@ -1,6 +1,6 @@
 ## Demonstração do projeto
 
-[![ARTEX PT-BR - Demonstração](https://img.youtube.com/vi/mIpoU_loZ8I/hqdefault.jpg)](https://youtu.be/mIpoU_loZ8I)
+https://youtu.be/mIpoU_loZ8I
 
 Clique na imagem para assistir ao vídeo.
 # ArtexOS 2.0.12 — Inteligência Artificial, Segurança e Autonomia
