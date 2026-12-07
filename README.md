@@ -3,6 +3,48 @@
 [![ARTEX PT-BR - Demonstração](https://img.youtube.com/vi/mIpoU_loZ8I/hqdefault.jpg)](https://youtu.be/mIpoU_loZ8I)
 
 Clique na imagem para assistir ao vídeo.
+# ArtexOS 2.0.12 — Inteligência Artificial, Segurança e Autonomia
+
+A **ArtexOS** é uma distribuição Linux personalizada, baseada no AnduinOS e na tecnologia Ubuntu, desenvolvida para oferecer uma experiência moderna, intuitiva e integrada, combinando inteligência artificial, segurança cibernética, privacidade e produtividade em um único sistema operacional.
+
+Com interface em português brasileiro e identidade visual própria, a ArtexOS foi projetada para usuários domésticos, estudantes, desenvolvedores, profissionais de tecnologia, especialistas em segurança da informação e empresas.
+
+## O que é a ISO ArtexOS?
+
+A ISO ArtexOS é uma imagem completa e inicializável do sistema operacional, que permite executar o sistema diretamente de um pendrive, sem instalação obrigatória, ou instalá-lo permanentemente em computadores e máquinas virtuais.
+
+## Principais funcionalidades
+
+- **Inteligência artificial local:** integração com Ollama e Qwen 2.5 3B, permitindo utilizar IA sem depender obrigatoriamente de internet ou APIs pagas.
+- **ARTEX Pentest:** plataforma integrada para testes de segurança autorizados, análise de vulnerabilidades e auditorias de segurança cibernética.
+- **Privacidade e autonomia:** possibilidade de processamento local de informações, reduzindo a dependência de serviços externos.
+- **Compatibilidade com Windows:** integração com Wine para execução de aplicativos Windows compatíveis, incluindo arquivos EXE e MSI.
+- **Produtividade:** LibreOffice em português brasileiro para criação de documentos, planilhas e apresentações.
+- **Ambiente de desenvolvimento:** ferramentas como Python, Java, Git, Docker e PostgreSQL.
+- **Virtualização:** suporte a QEMU, KVM e gerenciamento de máquinas virtuais em hardware compatível.
+- **Tecnologia mobile:** ferramentas ADB e Fastboot, além de integração com recursos de desenvolvimento UBports.
+- **Gerenciamento de discos:** ferramentas de particionamento, diagnóstico, criptografia e recuperação de dados.
+- **Recuperação do sistema:** recursos de snapshots e restauração de fábrica em instalações compatíveis.
+- **Modo Live USB:** possibilidade de experimentar o sistema diretamente pelo pendrive.
+- **Interface em português brasileiro:** ambiente gráfico moderno, personalizado e de fácil utilização.
+- **Componentes pré-integrados:** imagens Docker e modelo de inteligência artificial incorporados à ISO, reduzindo a necessidade de downloads no primeiro acesso.
+
+## Diferenciais da ArtexOS
+
+A ArtexOS vai além de uma distribuição Linux convencional. Sua proposta é reunir ferramentas profissionais, inteligência artificial local e recursos de segurança em um ambiente integrado, reduzindo a complexidade de instalação e configuração.
+
+O projeto também prevê a implementação do **ArtexOS Update Center**, uma central própria de aplicativos, extensões, atualizações e serviços profissionais, permitindo ampliar as funcionalidades do sistema sem necessidade de formatação ou reinstalação.
+
+## Nosso objetivo
+
+Construir um ecossistema tecnológico brasileiro que ofereça liberdade digital, inovação, segurança, acessibilidade e autonomia, respeitando os princípios do software livre e as licenças dos projetos de código aberto utilizados.
+
+**ArtexOS — Inteligência que transforma. Segurança que protege. Liberdade que conecta.**
+
+**Versão:** 2.0.12  
+**Arquitetura:** AMD64 — 64 bits  
+**Idioma principal:** Português brasileiro  
+**Des
 # ARTEX 2.0 — Inteligência Multiagente
 
 **Segurança cibernética • Inteligência artificial local • Português Brasil**
