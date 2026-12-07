@@ -63,8 +63,7 @@ Construir um ecossistema tecnológico brasileiro que ofereça liberdade digital,
 **Versão:** 2.0.12  
 **Arquitetura:** AMD64 — 64 bits  
 **Idioma principal:** Português brasileiro  
-**Des
-Baixar ISO
+**Baixar ISO
 https://drive.google.com/file/d/1NvFM-Wsq72wycaPGAcUIArjcqFEyvs7i/view?usp=sharing
 # ARTEX 2.0 — Inteligência Multiagente
 
